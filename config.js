@@ -2,9 +2,9 @@
 window.SURVEY_CONFIG = {
   // URL Web App của Google Apps Script (dạng https://script.google.com/macros/s/…/exec).
   // Để trống = CHẾ ĐỘ THỬ: không gửi đi đâu, chỉ lưu trên máy (xem và tải ở trang ?admin=1).
-  ENDPOINT: "https://script.google.com/macros/s/AKfycbwq-DxCqkQ2lkb8X3jAhDkkbI-yzIdgd9JfJZ-gQEDWdfKYYTgzCBYQcLTHj9mc3daWxA/exec",
+  ENDPOINT: "https://script.google.com/macros/s/AKfycbyp4Zb_6ekYGbg5xOfS4W6Yy-wvaXNMvYH_m8kncukIiY9qEMAoMW3rb_lF0IaZijdXZw/exec",
   // Mã bí mật, phải trùng TOKEN trong apps_script/Code.gs (chặn bớt dữ liệu rác; không phải bảo mật mạnh).
-  TOKEN: "7bF4GI71gGXhSKCQ8ar7NAn9",
+  TOKEN: "ttvCPazA5CeuustGqRkG7OYQ",
   // Hiện đồng hồ đếm thời gian làm bài ở đầu trang (thời gian luôn được ghi dù hiện hay ẩn).
   SHOW_TIMER: true,
   // Ba dòng dưới đoạn giới thiệu; để trống ("") thì dòng đó không hiện. Từ 25/10/2026 phần giới thiệu đã ghi
